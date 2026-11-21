@@ -1,0 +1,30 @@
+@media (min-width: 640px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 max(calc((100% - 1200px) / 2), 1rem);
+    }
+
+    .header-container {
+        padding: 1rem 0;
+    }
+
+    #menu-toggle {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+    }
+
+    nav a {
+        padding: 1rem 1.5rem;
+    }
+
+    .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+}
