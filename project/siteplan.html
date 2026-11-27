@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Website Planning Document for FitLife Hub: Beginner Workouts and Healthy Meal Guide.">
+    <meta name="author" content="Your Name">
+    <title>Site Plan | FitLife Hub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+
+            <div class="logo-box" aria-label="FitLife Hub Logo">
+                <svg role="img" aria-labelledby="logo-title"
+                width="56" height="56"
+                viewBox="0 0 64 64"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <title id="logo-title">FitLife Hub</title>
+                    <circle cx="32" cy="32" r="30" fill="#F8F9FA" />
+
+                    <rect x="14" y="25" width="6" height="14" rx="2" fill="#1B4332" />
+                    <rect x="44" y="25" width="6" height="14" rx="2" fill="#1B4332" />
+                    <rect x="20" y="30" width="24" height="4" fill="#E85D04" />
+                    <path d="M32 14C32 14 40 16 40 23C34 23 32 19 32 14Z" fill="#2D6A4F" />
+                </svg>
+            </div>
+            <div class="header-text">
+                <span class="doc-label">WEBSITE PLANNING DOCUMENT</span>
+                <h1>FitLife Hub</h1>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="plan-section">
+            <h2>Site Name</h2>
+            <p><strong>FitLife Hub: Beginner Workouts &amp; Healthy Meal Guide</strong> — This name was chosen because
+                it is memorable, welcoming, and clearly communicates the site's core focus: serving as a central place
+                ("Hub") where beginners can build a sustainable fitness lifestyle ("FitLife") through exercise and
+                nutrition.</p>
+            <p>Optional domain availability: <code class="domain-tag">fitlifehub-guide.org</code></p>
+        </section>
+
+        <section class="plan-section">
+            <h2>Site Purpose</h2>
+            <p>This informational and interactive website provides practical fitness routines and nutritious meal ideas
+                tailored specifically for beginners. It will consist of three main pages:</p>
+            <ul>
+                <li><strong>Home Page:</strong> Features daily wellness tips, quick-start guides, and featured routines.
+                </li>
+                <li><strong>Workouts Page:</strong> Showcases beginner-friendly exercises dynamically filterable by
+                    muscle group or available equipment.</li>
+                <li><strong>Nutrition Page:</strong> Displays healthy, easy-to-prepare recipes with nutritional
+                    breakdowns.</li>
+            </ul>
+            <p>Interactive JavaScript features will allow users to filter workouts and meals, save their favorite items
+                using <code>localStorage</code>, and submit their own healthy tips or questions through a validated HTML
+                contact form.</p>
+        </section>
+
+        <section class="plan-section">
+            <h2>Scenarios</h2>
+            <p>Target audience questions that will drive the content and structure of the website:</p>
+            <ul>
+                <li>"I am a complete beginner with no gym equipment at home—what full-body exercises can I start doing
+                    today?"</li>
+                <li>"What are some quick, high-protein healthy meals I can prepare in under 20 minutes after a workout?"
+                </li>
+                <li>"How can I save my favorite workout routines and recipes so I can easily find them again next week?"
+                </li>
+            </ul>
+        </section>
+
+        <section class="plan-section">
+            <h2>Color Schema</h2>
+            <p>The palette combines energizing athletic tones with fresh, natural greens to represent vitality, health,
+                and motivation. This document applies these exact colors:</p>
+
+            <div class="color-grid">
+                <div class="color-card">
+                    <div class="color-swatch swatch-primary"></div>
+                    <div class="color-info">
+                        <strong>#1B4332</strong>
+                        <span>Primary Dark Green: Header, footer, and main section headings (H2).</span>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch swatch-accent"></div>
+                    <div class="color-info">
+                        <strong>#E85D04</strong>
+                        <span>Energetic Orange: Accent borders, call-to-action buttons, and active highlights.</span>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch swatch-bg"></div>
+                    <div class="color-info">
+                        <strong>#F8F9FA</strong>
+                        <span>Clean Off-White: Main page background for a fresh, modern look.</span>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch swatch-text"></div>
+                    <div class="color-info">
+                        <strong>#212529</strong>
+                        <span>Charcoal Dark: Body paragraphs and list text for high readability contrast.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="plan-section">
+            <h2>Typography</h2>
+            <p>Two complementary Google Fonts were selected to balance strong athletic headings with clean, readable
+                instructional content:</p>
+
+            <div class="typography-box">
+                <div class="font-sample">
+                    <h3 class="font-heading-demo">Montserrat (Bold 700 / ExtraBold 800)</h3>
+                    <p><strong>Usage:</strong> Applied to the site title (H1), section headings (H2, H3), navigation
+                        links, and buttons. Its geometric structure conveys strength and energy.</p>
+                </div>
+                <hr>
+                <div class="font-sample">
+                    <p class="font-body-demo">Open Sans (Regular 400 / SemiBold 600) — "Consistency is the key to
+                        lasting fitness results."</p>
+                    <p><strong>Usage:</strong> Applied to all body paragraphs, recipe instructions, exercise
+                        descriptions, and form labels for effortless reading on both mobile and desktop screens.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="plan-section">
+            <h2>Wireframes (Home Page Layout)</h2>
+            <p>Below are the structural wireframes for the <strong>FitLife Hub</strong> Home Page across mobile and
+                desktop viewports:</p>
+
+            <div class="wireframes-container">
+
+                <div class="wireframe-wrapper">
+                    <h3>Mobile View (&lt; 768px)</h3>
+                    <div class="wireframe-box mobile-wf">
+                        <div class="wf-block wf-header">Header: Logo + Hamburger Menu (☰)</div>
+                        <div class="wf-block wf-hero">Hero Banner: Welcome Message + CTA Button</div>
+                        <div class="wf-block wf-card">Section 1: Daily Wellness Tip</div>
+                        <div class="wf-block wf-card">Section 2: Featured Beginner Workout</div>
+                        <div class="wf-block wf-card">Section 3: Featured Healthy Recipe</div>
+                        <div class="wf-block wf-form">Quick Tip / Newsletter Form</div>
+                        <div class="wf-block wf-footer">Footer: Copyright &amp; Links</div>
+                    </div>
+                </div>
+
+                <div class="wireframe-wrapper">
+                    <h3>Desktop View (&ge; 768px)</h3>
+                    <div class="wireframe-box desktop-wf">
+                        <div class="wf-block wf-header">Header: Logo (Left) | Horizontal Nav: Home · Workouts ·
+                            Nutrition (Right)</div>
+                        <div class="wf-block wf-hero">Full-Width Hero Image + Overlay Title &amp; "Start Your Journey"
+                            Button</div>
+                        <div class="wf-grid-3">
+                            <div class="wf-block wf-card">Card 1: Daily Wellness Tip</div>
+                            <div class="wf-block wf-card">Card 2: Featured Workout</div>
+                            <div class="wf-block wf-card">Card 3: Featured Recipe</div>
+                        </div>
+                        <div class="wf-grid-2">
+                            <div class="wf-block wf-card">Saved Favorites Preview (localStorage)</div>
+                            <div class="wf-block wf-form">Interactive Community Tip Form</div>
+                        </div>
+                        <div class="wf-block wf-footer">Footer: FitLife Hub | Social Links | Attributions</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 FitLife Hub | WDD 131 Website Planning Document</p>
+    </footer>
+
+</body>
+
+</html>
