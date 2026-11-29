@@ -8,13 +8,16 @@
     <meta name="author" content="FitLife Hub">
     <title>Product Review | FitLife Hub</title>
 
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
         rel="stylesheet">
 
     <link rel="stylesheet" href="styles/form.css">
+
     <script src="scripts/form.js" defer></script>
+    
 </head>
 
 <body>
@@ -24,7 +27,7 @@
 
     <main>
         <form method="get" action="review.html" class="review-form">
-            <p class="required-note"><span class="req">*</span> Indicates a required field</p>
+            <p class="required-note"><span class="req" aria-hidden="true">*</span> Indicates a required field</p>
 
             <div class="form-group">
                 <label for="productName">Product Name <span class="req" aria-hidden="true">*</span></label>
@@ -37,23 +40,23 @@
                 <legend>Overall Rating <span class="req" aria-hidden="true">*</span></legend>
                 <div class="rating-options">
                     <div class="rating-item">
-                        <label for="rating1">1 &star;</label>
+                        <label for="rating1">1 &#9734;</label>
                         <input type="radio" id="rating1" name="rating" value="1" required>
                     </div>
                     <div class="rating-item">
-                        <label for="rating2">2 &star;&star;</label>
+                        <label for="rating2">2 &#9734;&#9734;</label>
                         <input type="radio" id="rating2" name="rating" value="2" required>
                     </div>
                     <div class="rating-item">
-                        <label for="rating3">3 &star;&star;&star;</label>
+                        <label for="rating3">3 &#9734;&#9734;&#9734;</label>
                         <input type="radio" id="rating3" name="rating" value="3" required>
                     </div>
                     <div class="rating-item">
-                        <label for="rating4">4 &star;&star;&star;&star;</label>
+                        <label for="rating4">4 &#9734;&#9734;&#9734;&#9734;</label>
                         <input type="radio" id="rating4" name="rating" value="4" required>
                     </div>
                     <div class="rating-item">
-                        <label for="rating5">5 &star;&star;&star;&star;&star;</label>
+                        <label for="rating5">5 &#9734;&#9734;&#9734;&#9734;&#9734;</label>
                         <input type="radio" id="rating5" name="rating" value="5" required>
                     </div>
                 </div>
@@ -67,22 +70,18 @@
             <fieldset class="form-group checkbox-group">
                 <legend>Which features did you find useful in the product? <span class="optional">(Check all that
                         apply)</span></legend>
-
                 <label class="checkbox-label" for="featDurability">
                     <input type="checkbox" id="featDurability" name="features" value="Durability">
                     Durability
                 </label>
-
                 <label class="checkbox-label" for="featEase">
                     <input type="checkbox" id="featEase" name="features" value="Ease of Use">
                     Ease of Use
                 </label>
-
                 <label class="checkbox-label" for="featPerformance">
                     <input type="checkbox" id="featPerformance" name="features" value="Performance">
                     Performance
                 </label>
-
                 <label class="checkbox-label" for="featDesign">
                     <input type="checkbox" id="featDesign" name="features" value="Design">
                     Design

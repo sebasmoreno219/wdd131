@@ -44,6 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (yearSpan) {
         yearSpan.textContent = new Date().getFullYear();
     }
+
     if (modifiedP) {
         modifiedP.textContent = `Last Modification: ${document.lastModified}`;
     }
