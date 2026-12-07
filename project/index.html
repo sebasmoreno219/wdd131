@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="FitLife Hub: Practical beginner workouts, daily wellness tips, and quick healthy meal ideas to start your fitness journey.">
+    <meta name="author" content="Sebastian Moreno">
+
+    <title>FitLife Hub | Beginner Workouts &amp; Healthy Meal Guide</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="brand">
+                <svg role="img" aria-labelledby="logo-title" width="48" height="48" viewBox="0 0 64 64" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <title id="logo-title">FitLife Hub Logo</title>
+                    <circle cx="32" cy="32" r="30" fill="#F8F9FA" />
+                    <rect x="14" y="25" width="6" height="14" rx="2" fill="#1B4332" />
+                    <rect x="44" y="25" width="6" height="14" rx="2" fill="#1B4332" />
+                    <rect x="20" y="30" width="24" height="4" fill="#E85D04" />
+                    <path d="M32 14C32 14 40 16 40 23C34 23 32 19 32 14Z" fill="#2D6A4F" />
+                </svg>
+                <span>FitLife Hub</span>
+            </a>
+            <button id="menu-toggle" class="hamburger" aria-label="Toggle navigation menu"
+                aria-expanded="false">&#9776;</button>
+            <nav id="primary-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="workouts.html">Workouts</a></li>
+                    <li><a href="nutrition.html">Nutrition</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="images/hero.webp" alt="Person stretching outdoors before a morning beginner workout" width="1200"
+                height="500">
+            <div class="hero-overlay">
+                <h1>Build Your Sustainable Fitness Lifestyle</h1>
+                <p>Simple home workouts and 20-minute nutritious meals designed specifically for beginners.</p>
+                <a href="workouts.html" class="btn-primary">Start Your Journey</a>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2>Daily Highlights</h2>
+            <div class="grid-3">
+                <article class="card">
+                    <h3>Daily Wellness Tip</h3>
+                    <p id="daily-tip-text">Start every morning with a full glass of water before checking your phone.
+                        Proper hydration boosts energy, focus, and muscle recovery.</p>
+                    <button type="button" id="new-tip-btn" class="btn-secondary">Next Wellness Tip</button>
+                </article>
+
+                <article class="card">
+                    <img src="images/workout-squat.webp" alt="Beginner performing bodyweight squats" width="400"
+                        height="250" loading="lazy">
+                    <h3>Featured Workout: Bodyweight Squats</h3>
+                    <p>Build lower-body strength at home with zero equipment. Aim for 3 sets of 12 controlled
+                        repetitions.</p>
+                    <a href="workouts.html" class="text-link">Explore All Workouts &rarr;</a>
+                </article>
+
+                <article class="card">
+                    <img src="images/meal-bowl.webp" alt="Healthy chicken and quinoa protein bowl" width="400"
+                        height="250" loading="lazy">
+                    <h3>Featured Recipe: 15-Min Quinoa Bowl</h3>
+                    <p>Packed with 32g of lean protein, complex carbs, and healthy fats to refuel after exercise.</p>
+                    <a href="nutrition.html" class="text-link">Browse Healthy Meals &rarr;</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="container grid-2">
+            <div class="card">
+                <h2>Your Saved Favorites</h2>
+                <p>Items you bookmark on the Workouts or Nutrition pages appear right here for quick access:</p>
+                <ul id="favorites-list" class="favorites-list"></ul>
+                <button type="button" id="clear-favorites-btn" class="btn-secondary">Clear Saved Favorites</button>
+            </div>
+
+            <div class="card">
+                <h2>Share a Tip or Ask a Question</h2>
+                <form id="community-form" class="styled-form">
+                    <div class="form-group">
+                        <label for="user-name">Full Name *</label>
+                        <input type="text" id="user-name" name="userName" required placeholder="Sebastian Moreno">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="user-email">Email Address *</label>
+                        <input type="email" id="user-email" name="userEmail" required placeholder="sebas@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topic-category">Topic *</label>
+                        <select id="topic-category" name="topicCategory" required>
+                            <option value="">-- Select a Topic --</option>
+                            <option value="workout">Beginner Workout Question</option>
+                            <option value="nutrition">Healthy Meal Idea</option>
+                            <option value="wellness">Daily Wellness Tip</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="user-message">Your Tip or Question *</label>
+                        <textarea id="user-message" name="userMessage" rows="4" required
+                            placeholder="Share your favorite beginner habit or ask us anything..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Submit Message</button>
+                    <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 FitLife Hub | Beginner Workouts &amp; Healthy Meal Guide</p>
+            <p><a href="siteplan.html">Site Plan</a> | <a href="references.html">References &amp; Attributions</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>

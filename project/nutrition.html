@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Quick, high-protein healthy recipes under 20 minutes designed for fitness beginners.">
+    <meta name="author" content="Sebastian Moreno">
+
+    <title>Healthy Nutrition | FitLife Hub</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="brand">
+                <svg role="img" aria-labelledby="logo-title-n" width="48" height="48" viewBox="0 0 64 64" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <title id="logo-title-n">FitLife Hub Logo</title>
+                    <circle cx="32" cy="32" r="30" fill="#F8F9FA" />
+                    <rect x="14" y="25" width="6" height="14" rx="2" fill="#1B4332" />
+                    <rect x="44" y="25" width="6" height="14" rx="2" fill="#1B4332" />
+                    <rect x="20" y="30" width="24" height="4" fill="#E85D04" />
+                    <path d="M32 14C32 14 40 16 40 23C34 23 32 19 32 14Z" fill="#2D6A4F" />
+                </svg>
+                <span>FitLife Hub</span>
+            </a>
+            <button id="menu-toggle" class="hamburger" aria-label="Toggle navigation menu"
+                aria-expanded="false">&#9776;</button>
+            <nav id="primary-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="workouts.html">Workouts</a></li>
+                    <li><a href="nutrition.html" class="active">Nutrition</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-intro">
+            <h1>Quick &amp; Healthy Meal Guide</h1>
+            <p>Nutritious, beginner-friendly recipes ready in 20 minutes or less with clear calorie and protein
+                breakdowns.</p>
+
+            <div class="filter-controls" role="group" aria-label="Filter recipes">
+                <button type="button" class="meal-filter-btn active" data-meal-filter="all">All Meals</button>
+                <button type="button" class="meal-filter-btn" data-meal-filter="high-protein">High Protein
+                    (30g+)</button>
+                <button type="button" class="meal-filter-btn" data-meal-filter="under-15">Under 15 Mins</button>
+                <button type="button" class="meal-filter-btn" data-meal-filter="vegetarian">Vegetarian</button>
+            </div>
+        </section>
+
+        <section id="meals-grid" class="grid-3" aria-live="polite"></section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 FitLife Hub | Beginner Workouts &amp; Healthy Meal Guide</p>
+            <p><a href="siteplan.html">Site Plan</a> | <a href="references.html">References &amp; Attributions</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>
